@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no">
+  <title>Własny przycisk</title>
+  <link rel="stylesheet" href="../libs/css/uspi.css">
+  <style>
+    .hidden-row { display: none !important; }
+    .text-input { box-sizing: border-box; min-width: 0; }
+    .note { font-size: 12px; line-height: 1.45; color: #9a9a9a; padding: 4px 2px; }
+    .note code { color: #cfcfcf; }
+  </style>
+</head>
+<body>
+  <div class="uspi-wrapper hidden">
+    <form id="property-inspector">
+      <div class="uspi-item">
+        <div class="uspi-item-label">Nazwa w Zoom</div>
+        <input class="uspi-item-value text-input" name="pattern" type="text" placeholder="np. ^Napisy" data-default="">
+      </div>
+      <div class="uspi-item">
+        <div class="uspi-item-label">Podpis</div>
+        <input class="uspi-item-value text-input" name="label" type="text" placeholder="tekst na przycisku" data-default="">
+      </div>
+      <div class="uspi-item"><div class="note">Wyrażenie regularne dopasowane do nazwy elementu Zoom (tak jak czyta ją czytnik ekranu), np. <code>^Bezpieczeństwo</code> albo <code>Alt\+I</code> (Zaproś). Wielkość liter nie ma znaczenia.</div></div>
+    </form>
+  </div>
+  <script src="../libs/js/constants.js"></script>
+  <script src="../libs/js/eventEmitter.js"></script>
+  <script src="../libs/js/timers.js"></script>
+  <script src="../libs/js/utils.js"></script>
+  <script src="../libs/js/ulanziApi.js"></script>
+  <script src="./inspector.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+{
+  "Author": "chocolatescode",
+  "Name": "Zoom (bez skrótów)",
+  "Description": "Steruje spotkaniem Zoom przez Windows UI Automation — działa, gdy okno Zoom jest w tle. Ikony pokazują stan mikrofonu, kamery, udostępniania itd.",
+  "Icon": "images/plugin.png",
+  "Version": "1.2.0",
+  "Type": "JavaScript",
+  "CodePath": "plugin/app.js",
+  "UUID": "com.ulanzi.ulanzistudio.zoomctl",
+  "Category": "Zoom (UIA)",
+  "CategoryIcon": "images/category.png",
+  "Actions": [
+    {
+      "Name": "Mikrofon",
+      "Icon": "images/keys/mic_on.png",
+      "Tooltip": "Wycisz / wyłącz wyciszenie. Czerwony = wyciszony.",
+      "PropertyInspectorPath": "property-inspector/mic.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.mic",
+      "state": 0,
+      "States": [{ "Name": "Mikrofon", "Image": "images/keys/mic_idle.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Kamera",
+      "Icon": "images/keys/cam_on.png",
+      "Tooltip": "Włącz / wyłącz wideo. Czerwony = kamera wyłączona.",
+      "PropertyInspectorPath": "property-inspector/cam.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.cam",
+      "state": 0,
+      "States": [{ "Name": "Kamera", "Image": "images/keys/cam_idle.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Udostępnij ekran",
+      "Icon": "images/keys/share_off.png",
+      "Tooltip": "Rozpocznij / zatrzymaj udostępnianie ekranu.",
+      "PropertyInspectorPath": "property-inspector/share.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.share",
+      "state": 0,
+      "States": [{ "Name": "Udostępnij", "Image": "images/keys/share_idle.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Opuść / rozpocznij spotkanie",
+      "Icon": "images/keys/leave.png",
+      "Tooltip": "Na spotkaniu: opuść je lub zakończ dla wszystkich. Poza spotkaniem: rozpocznij nowe spotkanie.",
+      "PropertyInspectorPath": "property-inspector/leave.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.leave",
+      "state": 0,
+      "States": [{ "Name": "Opuść", "Image": "images/keys/leave.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Podnieś rękę",
+      "Icon": "images/keys/hand_down.png",
+      "Tooltip": "Podnieś / opuść rękę. Żółty = ręka podniesiona.",
+      "PropertyInspectorPath": "property-inspector/none.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.hand",
+      "state": 0,
+      "States": [{ "Name": "Ręka", "Image": "images/keys/hand_idle.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Reakcja",
+      "Icon": "images/keys/react_5.png",
+      "Tooltip": "Wysyła reakcję (brawa, kciuk, serce…).",
+      "PropertyInspectorPath": "property-inspector/react.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.react",
+      "state": 0,
+      "States": [{ "Name": "Reakcja", "Image": "images/keys/react_5.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Wycisz wszystkich",
+      "Icon": "images/keys/mute_all.png",
+      "Tooltip": "Wycisza wszystkich uczestników (prowadzący / współprowadzący).",
+      "PropertyInspectorPath": "property-inspector/none.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.muteall",
+      "state": 0,
+      "States": [{ "Name": "Wycisz wszystkich", "Image": "images/keys/mute_all.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Nagrywanie",
+      "Icon": "images/keys/rec_off.png",
+      "Tooltip": "Rozpocznij / zatrzymaj nagrywanie. Czerwony = nagrywanie trwa.",
+      "PropertyInspectorPath": "property-inspector/none.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.record",
+      "state": 0,
+      "States": [{ "Name": "Nagrywanie", "Image": "images/keys/rec_idle.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Uczestnicy",
+      "Icon": "images/keys/participants.png",
+      "Tooltip": "Pokaż / ukryj panel uczestników.",
+      "PropertyInspectorPath": "property-inspector/none.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.participants",
+      "state": 0,
+      "States": [{ "Name": "Uczestnicy", "Image": "images/keys/participants.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Czat",
+      "Icon": "images/keys/chat.png",
+      "Tooltip": "Pokaż / ukryj panel czatu.",
+      "PropertyInspectorPath": "property-inspector/none.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.chat",
+      "state": 0,
+      "States": [{ "Name": "Czat", "Image": "images/keys/chat.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Pełny ekran",
+      "Icon": "images/keys/full_off.png",
+      "Tooltip": "Włącz / wyłącz pełny ekran okna spotkania.",
+      "PropertyInspectorPath": "property-inspector/none.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.fullscreen",
+      "state": 0,
+      "States": [{ "Name": "Pełny ekran", "Image": "images/keys/full_off.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Widok galeria / mówca",
+      "Icon": "images/keys/view_gallery.png",
+      "Tooltip": "Przełącz widok galerii i mówcy. Ikona pokazuje bieżący widok.",
+      "PropertyInspectorPath": "property-inspector/view.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.view",
+      "state": 0,
+      "States": [{ "Name": "Widok", "Image": "images/keys/view_idle.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Pokaż okno Zoom",
+      "Icon": "images/keys/show.png",
+      "Tooltip": "Przywraca okno spotkania na wierzch.",
+      "PropertyInspectorPath": "property-inspector/none.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.show",
+      "state": 0,
+      "States": [{ "Name": "Pokaż Zoom", "Image": "images/keys/show.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    },
+    {
+      "Name": "Własny przycisk Zoom",
+      "Icon": "images/keys/custom.png",
+      "Tooltip": "Klika dowolny element Zoom o nazwie pasującej do wzorca.",
+      "PropertyInspectorPath": "property-inspector/custom.html",
+      "UUID": "com.ulanzi.ulanzistudio.zoomctl.custom",
+      "state": 0,
+      "States": [{ "Name": "Zoom", "Image": "images/keys/custom.png" }],
+      "SupportedInMultiActions": true, "Controllers": ["Keypad"], "Devices": []
+    }
+  ],
+  "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+  "Software": { "MinVersion": "2.1.0" }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no">
+  <title>Reakcja</title>
+  <link rel="stylesheet" href="../libs/css/uspi.css">
+  <style>
+    .hidden-row { display: none !important; }
+    .text-input { box-sizing: border-box; min-width: 0; }
+    .note { font-size: 12px; line-height: 1.45; color: #9a9a9a; padding: 4px 2px; }
+    .note code { color: #cfcfcf; }
+  </style>
+</head>
+<body>
+  <div class="uspi-wrapper hidden">
+    <form id="property-inspector">
+      <div class="uspi-item">
+        <div class="uspi-item-label">Reakcja</div>
+        <select class="uspi-item-value select" name="reaction" data-default="5">
+          <option value="4">👏 Brawa</option>
+          <option value="5">👍 Kciuk w górę</option>
+          <option value="6">❤️ Serce</option>
+          <option value="7">😂 Śmiech</option>
+          <option value="8">😮 Wow</option>
+          <option value="9">🎉 Hura</option>
+        </select>
+      </div>
+      <div class="uspi-item"><div class="note">Działa w tle — okno Zoom nie musi być aktywne.</div></div>
+    </form>
+  </div>
+  <script src="../libs/js/constants.js"></script>
+  <script src="../libs/js/eventEmitter.js"></script>
+  <script src="../libs/js/timers.js"></script>
+  <script src="../libs/js/utils.js"></script>
+  <script src="../libs/js/ulanziApi.js"></script>
+  <script src="./inspector.js"></script>
+</body>
+</html>

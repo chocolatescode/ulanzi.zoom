@@ -1,0 +1,6 @@
+plugin.log
+plugin.log.old
+helper.log
+*.old.exe
+*.new.exe
+*.bak
